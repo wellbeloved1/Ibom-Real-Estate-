@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Partify - Ultimate Party Ticketing</title>
+  <link href="https://fonts.googleapis.com/css2?family=Lato&family=Poppins&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+<header>
+  <div class="logo" id="logo">Partify</div>
+  <nav>
+    <a href="index.html" class="active">Home</a>
+    <a href="listings.html">Browse Parties</a>
+    <a href="#">Create Event</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+  </nav>
+  <div class="user-actions">
+    <button id="signUpBtn">Sign Up</button>
+    <button id="loginBtn">Login</button>
+  </div>
+</header>
+
+<div class="scrolling-banner">
+  <div class="scrolling-content" id="scrollingContent"></div>
+</div>
+
+<section class="scrolling-video-banner" aria-label="Upcoming Events">
+  <div class="scrolling-video-track" id="scrollingVideoTrack"></div>
+</section>
+
+<section class="hero">
+  <h1>Partify</h1>
+  <p>Your Ultimate Party Ticketing Platform</p>
+  <div class="search-bar">
+    <input type="text" id="searchLocation" placeholder="Location" />
+    <input type="date" id="searchDate" />
+    <select id="searchTheme">
+      <option value="">Theme</option>
+      <option value="beach">Beach</option>
+      <option value="club">Club</option>
+      <option value="festival">Festival</option>
+      <option value="party">Party</option>
+    </select>
+    <button id="searchBtn">Search</button>
+  </div>
+  <div class="cta-buttons">
+    <button id="browsePartiesBtn">Browse Parties</button>
+    <button id="createEventBtn">Create an Event</button>
+  </div>
+</section>
+
+<section class="featured-events">
+  <h2>Featured Parties</h2>
+  <div class="rotating-carousel" id="rotatingCarousel"></div>
+</section>
+
+<section class="contact-section">
+  <h2>Contact Us</h2>
+  <form id="contactForm" action="#" method="POST">
+    <label for="name">Name</label>
+    <input type="text" id="name" name="name" placeholder="Your full name" required />
+    <label for="email">Email</label>
+    <input type="email" id="email" name="email" placeholder="Your email" required />
+    <label for="message">Message</label>
+    <textarea id="message" name="message" placeholder="Write your message here..." required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<section class="social-icons-section">
+  <div class="social-icons">
+    <a href="https://facebook.com/YourPage" target="_blank" aria-label="Facebook" class="fab fa-facebook-f"></a>
+    <a href="https://twitter.com/YourPage" target="_blank" aria-label="Twitter" class="fab fa-twitter"></a>
+    <a href="https://instagram.com/YourPage" target="_blank" aria-label="Instagram" class="fab fa-instagram"></a>
+    <a href="https://linkedin.com/in/YourPage" target="_blank" aria-label="LinkedIn" class="fab fa-linkedin-in"></a>
+    <a href="mailto:contact@partify.com" aria-label="Email" class="fas fa-envelope"></a>
+  </div>
+</section>
+
+<script src="js/script.js"></script>
+</body>
+</html>
